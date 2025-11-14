@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "546930507923",
+    "project_id": "mynotes-7382231",
+    "storage_bucket": "mynotes-7382231.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546930507923:android:2d4ac6793a519649410d66",
+        "android_client_info": {
+          "package_name": "com.android.application"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOPB7O_dLTeKtCCNXWXL8X73atCyP2UE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:546930507923:android:6bd51cf9b815fa8c410d66",
+        "android_client_info": {
+          "package_name": "com.example.restaurant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOPB7O_dLTeKtCCNXWXL8X73atCyP2UE0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
