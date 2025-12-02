@@ -12,10 +12,10 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
   await Firebase.initializeApp(
     options: FirebaseOptions(
-      apiKey: "AIzaSyDOPB7O_dLTeKtCCNXWXL8X73atCyP2UE0",
-      appId: '1:546930507923:android:2d4ac6793a519649410d66',
-      messagingSenderId: '546930507923',
-      projectId: "mynotes-7382231",
+      apiKey: "Insert your own API KEY",
+      appId: 'Insert your own APP_ID',
+      messagingSenderId: 'Insert your own MSG_ID',
+      projectId: "Insert your own PROJECT_ID",
     ),
   );
   runApp(const MyApp());
